@@ -38,6 +38,7 @@ Und selbst ohne einen Programmabsturz kann es manchmal wünschenswert sein, eine
 ### Erstellung von Backups
 
 Bestimmte Aktionen lösen automatisch das Erstellen eines Backups aus. Eine manuelle Erstellung ist momentan nicht implementiert.
+Sind die Backups "voll", d.h. es gibt schon 255 Backups, wird das älteste gelöscht. 
 
 Der vielleicht wichtigste Auslöser ist das wiederherstellen eines Backups. Wenn etwas schief lief, will man ja wieder zurück können...
 
@@ -47,11 +48,11 @@ Dafür gibt es den Menüeintrag Schaltung -> Backups
 
 ### Bereinigung von Backups
 
-Es werden höchstens 254 Backups erstellt. Danach wird das jeweils älteste überschrieben.
+Es werden höchstens 255 Backups erstellt. Danach wird das jeweils älteste überschrieben.
 
 Die schnelle Bereinigung entfernt Backups nur, wenn sie chronologisch aufeinander folgen und den exakt gleichen Zustand abbilden.
 
-Die gründliche Bereinigung entfernt zusätzlich Backups, die nicht wiederhergestellt werden können. Da das das tatsächliche Laden von bis zu 254 Backups beinhaltet kann dieser Vorgang unter Umständen recht lang dauern.
+Die gründliche Bereinigung entfernt zusätzlich Backups, die nicht wiederhergestellt werden können. Da das das tatsächliche Laden von bis zu 255 Backups beinhaltet kann dieser Vorgang unter Umständen recht lang dauern.
 
 Ist die Backup-Datei (aufgrund von Fragmentierung) mehr als doppelt so groß wie die tatsächlich abgelegten Daten, wird sie komplett neu geschrieben.
 
