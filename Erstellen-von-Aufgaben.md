@@ -59,6 +59,8 @@ Aufgaben werden als komplett eigenständige Objekte gespeichert. Auf diese Weise
 
 Ein weiterer Effekt ist jedoch, dass Änderungen an der Palette nicht automatisch in die Aufgaben übernommen werden.
 
+Die Bearbeitung kann zu jedem Zeitpunkt abgebrochen werden - durch Schließen des Dialogs oder durch eine andere Aktion als "Zurück zur vorherigen" beim Bearbeiten der Vorgabe. 
+
 
 
 
