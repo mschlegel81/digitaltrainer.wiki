@@ -13,7 +13,7 @@ Ich würde jedoch empfehlen, die Eingänge und Ausgänge ausführlicher (vor all
 _**Beispiel:** Mein Volladdierer in der Palette hat einen Ausgang "C" (für carry). Das ist gut lesbar, wenn ich das Element irgendwo verwende. Für eine Aufgabe würde ich den Anschluss klarer mit "carry out" oder "Ausgehender Übertrag" beschriften._
 
 # Erstellen der Aufgabe
-##Titel 
+## Titel 
 wird vor allem in der Übersicht angzeigt. Er sollte möglichst kurz sein.
 
 ## Beschreibung
